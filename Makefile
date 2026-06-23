@@ -22,8 +22,8 @@ all: cli break
 # Terminal control — needs only GLib.
 cli: $(CLI)
 
-$(CLI): src/cli.c src/config.c src/config.h | $(BUILD)
-	$(CC) $(CFLAGS) $(GLIB_CFLAGS) -o $@ src/cli.c src/config.c $(GLIB_LIBS)
+$(CLI): src/main.c src/config.c src/config.h | $(BUILD)
+	$(CC) $(CFLAGS) $(GLIB_CFLAGS) -o $@ src/main.c src/config.c $(GLIB_LIBS)
 
 # Break overlay — needs GTK4 (install libgtk-4-dev first).
 break: $(BREAK)
