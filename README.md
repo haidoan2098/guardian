@@ -11,6 +11,8 @@ way.
 
 See [DESIGN.md](DESIGN.md) for the architecture and rationale.
 
+![Break overlay](docs/screenshot.png)
+
 ---
 
 ## Requirements
